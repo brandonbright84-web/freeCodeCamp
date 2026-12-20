@@ -38,7 +38,7 @@
     "@vitest/ui": "3.2.7",
     "eslint": "9.39.5",
     "jsdom": "26.1.0",
-    "vitest": "3.2.7"
+    "vitest": "4.1.11"
   },
   "dependencies": {
     "@babel/preset-env": "7.29.7",
